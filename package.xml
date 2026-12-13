@@ -4,7 +4,7 @@
   <name>ros2_jazzy_nav</name>
   <version>0.0.0</version>
   <description>TODO: Package description</description>
-  <maintainer email="my_email@email.com">Josh Newans</maintainer>
+  <maintainer email="bdigney@shaw.ca">bdigney</maintainer>
   <license>TODO: License declaration</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
